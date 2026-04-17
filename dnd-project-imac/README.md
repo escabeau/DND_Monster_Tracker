@@ -1,38 +1,16 @@
-# dnd-project-imac
+# D&D Tracker - Bestiaire & Gestion d'Aventure
 
-This template should help get you started developing with Vue 3 in Vite.
+Ce projet est développé avec Vue.js 3 dans le cadre du cours de Programmation Web 3 (IMAC 2026). L'application permet d'explorer le bestiaire de Donjons et Dragons, de filtrer les créatures et de gérer une liste d'aventure personnalisée avec des outils de visualisation.
 
-## Recommended IDE Setup
+## 🚀 Fonctionnalités
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
-
-## Recommended Browser Setup
-
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
-npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
+* **Exploration du Bestiaire** : Consultation des monstres via l'API Open5e.
+* **Recherche & Filtrage** :
+  * Recherche textuelle dynamique par nom.
+  * Tri par nom ou par Points de Vie (HP).
+  * Navigation alphabétique rapide avec optimisation de pagination.
+* **Gestion d'Aventure** :
+  * Ajout de monstres à une liste locale par double-clic.
+  * Gestion des quantités (incrémentation/décrémentation) et suppression.
+* **Data-Visualisation** : Dashboard affichant un graphique de la "Force Totale" (PV × Quantité) des monstres de l'aventure.
+* **Persistance** : Sauvegarde automatique de la liste d'aventure et des préférences de recherche dans le `localStorage`.
